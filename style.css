@@ -1,0 +1,23 @@
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family: Arial, sans-serif; background:#f9f9f9; color:#333; }
+header { background:#ff6b35; color:white; text-align:center; padding:30px 20px; }
+header h1 { font-size:2.5em; }
+main { padding:20px; }
+.cards { display:grid; grid-template-columns:1fr 1fr; gap:15px; }
+.card { background:white; border-radius:12px; overflow:hidden; box-shadow:0 4px 10px rgba(0,0,0,0.1); cursor:pointer; }
+.card img { width:100%; height:180px; object-fit:cover; }
+.card h3 { padding:10px 15px 5px; }
+.card p { padding:0 15px 15px; font-size:0.9em; color:#666; }
+.big-buttons { display:flex; gap:15px; margin:30px 20px; }
+.big-buttons button { flex:1; padding:18px; font-size:1.2em; background:#ff6b35; color:white; border:none; border-radius:12px; }
+#detail-page { background:#000; }
+.detail-card { background:white; margin:20px; border-radius:15px; overflow:hidden; text-align:center; }
+.detail-card img { width:100%; height:350px; object-fit:cover; }
+.detail-card h1 { padding:20px 20px 10px; }
+.detail-card p { padding:0 30px 20px; color:#555; }
+.detail-card button { margin:10px; padding:15px 30px; font-size:1.1em; border:none; border-radius:10px; background:#ff6b35; color:white; }
+.back { background:#aaa !important; }
+.form-container { padding:40px 20px; text-align:center; }
+.form-container input { width:100%; padding:15px; margin:10px 0; border:1px solid #ddd; border-radius:8px; font-size:1em; }
+.form-container button { width:100%; padding:18px; margin-top:20px; background:#ff6b35; color:white; border:none; border-radius:10px; font-size:1.2em; }
+@media (max-width:600px) { .cards { grid-template-columns:1fr; } }

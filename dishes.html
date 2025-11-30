@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ChefHub - Dishes</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header><h1>All Dishes</h1></header>
+  <main class="cards">
+    <div class="card" onclick="openDish(1)">
+      <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400" alt="Pizza">
+      <h3>Margherita Pizza</h3>
+      <p>$12.99 • Chef Mario • 4.9★</p>
+    </div>
+    <div class="card" onclick="openDish(2)">
+      <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400" alt="Pasta">
+      <h3>Creamy Alfredo Pasta</h>
+      <p>$15.99 • Chef Anna • 4.8★</p>
+    </div>
+    <div class="card" onclick="openDish(3)">
+      <img src="https://images.unsplash.com/photo-1567620905732-2d95f2e? w=400" alt="Burger">
+      <h3>Classic Burger</h3>
+      <p>$10.99 • Chef John • 4.7★</p>
+    </div>
+  </main>
+
+  <script>
+    function openDish(id) {
+      location.href = `dish-detail.html?id=${id}`;
+    }
+  </script>
+  <script src="sw-register.js"></script>
+</body>
+</html>

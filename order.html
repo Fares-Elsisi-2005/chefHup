@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order - ChefHub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="form-container">
+    <h1>Complete Your Order</h1>
+    <form onsubmit="alert('Order placed successfully!'); event.preventDefault();">
+      <input type="text" placeholder="Your Name" required>
+      <input type="text" placeholder="Delivery Address" required>
+      <input type="tel" placeholder="Phone Number" required>
+      <button type="submit">Place Order</button>
+      <button type="button" onclick="history.back()" class="back">Cancel</button>
+    </form>
+  </div>
+  <script src="sw-register.js"></script>
+</body>
+</html>

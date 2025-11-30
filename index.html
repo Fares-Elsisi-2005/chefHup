@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <html>
+    <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>ChefHub - Home</title>
+      <link rel="stylesheet" href="style.css" />
+      <link rel="manifest" href="manifest.json" />
+      <meta name="theme-color" content="#ff6b35" />
+      <link rel="icon" href="./icon-192.svg" />
+    </head>
+    <body>
+      <header>
+        <h1>ChefHub</h1>
+        <p>Delicious food from top chefs</p>
+      </header>
+
+      <main>
+        <section class="featured">
+          <h2>Featured Dishes</h2>
+          <div class="cards">
+            <div class="card" onclick="location.href='dishes.html'">
+              <img
+                src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400"
+                alt="Pizza"
+              />
+              <h3>Margherita Pizza</h3>
+              <p>$12.99 • Chef Mario</p>
+            </div>
+            <div class="card" onclick="location.href='dishes.html'">
+              <img
+                src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400"
+                alt="Pasta"
+              />
+              <h3>Creamy Pasta</h3>
+              <p>$15.99 • Chef Anna</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="featured">
+          <h2>Top Chefs</h2>
+          <div class="cards">
+            <div class="card" onclick="location.href='chefs.html'">
+              <img
+                src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=400"
+                alt="Mario"
+              />
+              <h3>Chef Mario</h3>
+              <p>Italian Master • 4.9★</p>
+            </div>
+            <div class="card" onclick="location.href='chefs.html'">
+              <img
+                src="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=400"
+                alt="Anna"
+              />
+              <h3>Chef Anna</h3>
+              <p>Pasta Queen • 4.8★</p>
+            </div>
+          </div>
+        </section>
+
+        <div class="big-buttons">
+          <button onclick="location.href='dishes.html'">All Dishes</button>
+          <button onclick="location.href='chefs.html'">All Chefs</button>
+        </div>
+      </main>
+
+      <script src="sw-register.js"></script>
+    </body>
+  </html>
+</html>
